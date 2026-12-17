@@ -8,12 +8,11 @@ class Solution:
             return 0
 
         for i in range(len(nums)):
-            prefix += nums[i]
-            rem = prefix % p
-            needed = (rem - target) % p
-            if needed in hashmap:
+            prefix = (prefix + nums[i]) % p
+            needed = (prefix - target + p) % p
+            if needed  in hashmap:
                 res = min(res,i - hashmap[needed])
-            hashmap[rem] = i
+            hashmap[prefix] = i
 
         return res if res < len(nums) else -1
 
