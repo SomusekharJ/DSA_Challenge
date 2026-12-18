@@ -1,31 +1,17 @@
 class Solution:
     def numberOfSubarrays(self, nums: list[int], k: int) -> int:
-        def helper(x):
-            if x < 0 : return 0
-
-            binary = []
-            for i in range(len(nums)):
-                binary.append(nums[i] % 2)
-
-            count = 0
-            left = 0
-            currsum = 0
-            for i in range(len(binary)):
-                currsum += binary[i]
-
-                while currsum > x:
-                    currsum -= binary[left]
-                    left += 1
-                    
-                count += (i - left + 1)
-
-            return count
-
-        return helper(k) - helper(k - 1)
-
+        for i in range(len(nums)):
+            nums[i] = nums[i] % 2
+            
+        res = 0
+        prefix = 0
+        hashmap = {0:1}
+        for i in range(len(nums)):
+            prefix += nums[i]
+            remaining = prefix - k
+            if remaining in hashmap:
+                res += hashmap.get(remaining,0)
+            hashmap[prefix] = hashmap.get(prefix,0) + 1
         
-                
-
-                
-
+        return res
         
