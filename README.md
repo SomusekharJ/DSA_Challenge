@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/SomusekharJ/DSA_Challenge/tree/master/0930-binary-subarrays-with-sum) |
 | [1052-grumpy-bookstore-owner](https://github.com/SomusekharJ/DSA_Challenge/tree/master/1052-grumpy-bookstore-owner) |
 | [1248-count-number-of-nice-subarrays](https://github.com/SomusekharJ/DSA_Challenge/tree/master/1248-count-number-of-nice-subarrays) |
+| [1314-matrix-block-sum](https://github.com/SomusekharJ/DSA_Challenge/tree/master/1314-matrix-block-sum) |
 | [1590-make-sum-divisible-by-p](https://github.com/SomusekharJ/DSA_Challenge/tree/master/1590-make-sum-divisible-by-p) |
 | [2270-number-of-ways-to-split-array](https://github.com/SomusekharJ/DSA_Challenge/tree/master/2270-number-of-ways-to-split-array) |
 | [2574-left-and-right-sum-differences](https://github.com/SomusekharJ/DSA_Challenge/tree/master/2574-left-and-right-sum-differences) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/SomusekharJ/DSA_Challenge/tree/master/0724-find-pivot-index) |
 | [0930-binary-subarrays-with-sum](https://github.com/SomusekharJ/DSA_Challenge/tree/master/0930-binary-subarrays-with-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/SomusekharJ/DSA_Challenge/tree/master/1248-count-number-of-nice-subarrays) |
+| [1314-matrix-block-sum](https://github.com/SomusekharJ/DSA_Challenge/tree/master/1314-matrix-block-sum) |
 | [1590-make-sum-divisible-by-p](https://github.com/SomusekharJ/DSA_Challenge/tree/master/1590-make-sum-divisible-by-p) |
 | [2270-number-of-ways-to-split-array](https://github.com/SomusekharJ/DSA_Challenge/tree/master/2270-number-of-ways-to-split-array) |
 | [2574-left-and-right-sum-differences](https://github.com/SomusekharJ/DSA_Challenge/tree/master/2574-left-and-right-sum-differences) |
@@ -63,4 +65,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0304-range-sum-query-2d-immutable](https://github.com/SomusekharJ/DSA_Challenge/tree/master/0304-range-sum-query-2d-immutable) |
+| [1314-matrix-block-sum](https://github.com/SomusekharJ/DSA_Challenge/tree/master/1314-matrix-block-sum) |
 <!---LeetCode Topics End-->
